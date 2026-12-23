@@ -228,36 +228,14 @@ export function initWorkFilters() {
   if (!filters.length) return;
 
   filters.forEach(btn => {
+    btn.setAttribute('aria-pressed', String(btn.classList.contains('active-work')));
     btn.addEventListener('click', () => {
-      // Re-query on every click so we always reference the current DOM nodes,
-      // even after renderProjects() has replaced .work__container innerHTML.
-      const cards = document.querySelectorAll('.work__card');
-
-      filters.forEach(f => f.classList.remove('active-work'));
-      btn.classList.add('active-work');
-
-      const val = btn.dataset.filter;
-
-      cards.forEach(card => {
-        const matches = val === 'all' || card.classList.contains(val);
-
-        if (matches) {
-          card.style.display = '';
-          requestAnimationFrame(() => {
-            card.style.opacity  = '0';
-            card.style.transform = 'scale(0.96) translateY(8px)';
-            requestAnimationFrame(() => {
-              card.style.transition = 'opacity 350ms cubic-bezier(0.22,1,0.36,1), transform 350ms cubic-bezier(0.22,1,0.36,1)';
-              card.style.opacity   = '1';
-              card.style.transform = '';
-            });
-          });
-        } else {
-          card.style.transition = 'opacity 200ms ease, transform 200ms ease';
-          card.style.opacity    = '0';
-          card.style.transform  = 'scale(0.95)';
-          setTimeout(() => { card.style.display = 'none'; }, 210);
-        }
+      filters.forEach(filter => {
+        filter.classList.toggle('active-work', filter === btn);
+        filter.setAttribute('aria-pressed', String(filter === btn));
+      });
+      document.querySelectorAll('.work__card').forEach(card => {
+        card.hidden = btn.dataset.filter !== 'all' && !card.classList.contains(btn.dataset.filter);
       });
     });
   });

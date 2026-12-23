@@ -61,7 +61,7 @@ function t(key) {
 
 const _fallback = {
   'contact.form_success': 'Mensagem enviada! Entrarei em contato em breve. 👋',
-  'contact.form_error':   'Não foi possível enviar. Tente o e-mail diretamente.',
+  'contact.form_error':   'Não foi possível enviar. Tente novamente ou entre em contato pelo LinkedIn.',
 };
 
 function setFeedback(el, msg, type) {
