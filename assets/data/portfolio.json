@@ -2,29 +2,40 @@
   "i18n": {
     "pt": {
       "nav": {
-        "home": "Início", "about": "Sobre", "experience": "Exp.",
-        "work": "Projetos", "documents": "Docs", "contact": "Contato"
+        "home": "Início",
+        "about": "Sobre",
+        "experience": "Exp.",
+        "work": "Projetos",
+        "documents": "Docs",
+        "contact": "Contato"
       },
       "hero": {
         "greeting": "Olá, eu sou",
-        "title": "Engenheiro <span class=\"dim\">Mobile (Flutter) &amp;</span> Frontend",
-        "description": "5 anos criando interfaces de alta complexidade para <strong>IoT</strong>, <strong>Streaming de Vídeo</strong> e controle de hardware. Bacharel em Engenharia da Computação e mestrando em Ciências da Computação (UFU).",
-        "cta_primary": "Download CV",
-        "cta_secondary": "Vamos conversar",
-        "stat_years_label": "Anos de Exp.",
-        "stat_projects_label": "Projetos",
-        "stat_langs_label": "Idiomas"
+        "title": "Engenheiro de Software",
+        "description": "Construo interfaces para broadcast, streaming e sistemas de hardware em tempo real, com React, TypeScript, Next.js, Flutter e IA aplicada.",
+        "cta_primary": "Ver projetos",
+        "cta_secondary": "Currículo",
+        "stat_years_label": "Anos de experiência",
+        "stat_rank_label": "Centelha/FAPEMIG",
+        "stat_gpi_label": "Unidades Playcast GPI produzidas",
+        "stat_pwa_label": "Inscritos em congresso com PWA",
+        "stat_rank_value": "6 de 749"
       },
       "about": {
         "subtitle": "Minha Jornada",
         "title": "Sobre Mim",
         "box_exp": "Anos de Experiência",
-        "box_projects": "Projetos Entregues",
+        "box_projects": "No Centelha/FAPEMIG",
         "box_degree": "Mestrado",
         "box_degree_sub": "UFU — Ciência da Computação",
-        "box_langs": "Idiomas (PT/EN/ES)",
-        "description": "Atualmente na <strong>ViaSoftware / Viacast</strong>, desenvolvo produtos proprietários de hardware e software para os mercados de <strong>Broadcast</strong> e <strong>Telecomunicações</strong>.<br><br>Minha especialidade é criar aplicações mobile com <strong>Flutter</strong> que se comunicam diretamente com hardware embarcado — desde modems 4G/5G via AT Commands e portas seriais, até dashboards de telemetria em tempo real — e interfaces web robustas com <strong>React / TypeScript</strong>, sempre orientadas a performance e arquiteturas <strong>Offline-First</strong>.<br><br>Sou mestrando em Ciências da Computação (UFU), com pesquisa em Visão Computacional aplicada a automação industrial.",
-        "cta": "Entre em Contato"
+        "box_langs": "PT nativo · EN B2 · ES intermediário",
+        "description": "Construo interfaces para produtos que precisam funcionar com hardware, dados ao vivo e pessoas em campo. Tenho mais de 5 anos de experiência, incluindo estágio, em broadcast, streaming e aviação. Sou mestrando em Ciência da Computação, com foco em IA, na UFU, em Uberlândia.",
+        "cta": "Entre em Contato",
+        "stack_title": "Stack técnica",
+        "stack": "React, TypeScript e Next.js (SSR, SSG e App Router) na web; Flutter e Dart no mobile; Node.js, WebSockets, PostgreSQL e Firebase em serviços e dados em tempo real. Também trabalho com Python, Docker, Linux, Bash, modernização de PHP legado e Figma.",
+        "open_source_title": "Código aberto",
+        "open_source": "Também publico componentes React reutilizáveis no npm.",
+        "source_code": "Código-fonte"
       },
       "experience": {
         "subtitle": "Trajetória Profissional",
@@ -34,39 +45,22 @@
         "subtitle": "Portfólio",
         "title": "Projetos em Destaque",
         "filter_all": "Todos",
-        "building_title": "Construindo Agora",
-        "building_subtitle": "Projetos ativos em desenvolvimento",
-        "view_details": "Ver detalhes",
-        "view_demo": "Ver demo"
+        "view_production": "Ver em produção"
       },
       "documents": {
         "subtitle": "Downloads",
-        "title": "Documentos & Certificações",
+        "title": "Currículo e certificações",
         "cv_title": "Currículo",
-        "cv_desc": "Currículo profissional completo com experiência, formação e competências técnicas.",
-        "cover_title": "Carta de Apresentação",
-        "cover_desc": "Carta personalizada destacando motivações e objetivos profissionais.",
-        "transcripts_title": "Histórico Acadêmico",
-        "transcripts_desc": "Histórico completo do Bacharelado em Engenharia da Computação (UFU).",
-        "diploma_title": "Diploma",
-        "diploma_desc": "Diploma de Engenharia da Computação — Universidade Federal de Uberlândia (UFU).",
+        "cv_desc": "Currículo profissional com experiência, formação e competências técnicas.",
         "view": "Ver",
         "credential": "Ver credencial"
       },
       "contact": {
         "subtitle": "Contato",
         "title": "Vamos Trabalhar Juntos",
-        "description": "Aberto a remoto, projetos internacionais e consultoria técnica.",
+        "description": "Se você trabalha com broadcast, aviação, energia, agro ou produtos que conectam software e hardware, vou gostar de trocar experiências.",
         "location_label": "Localização",
         "location_value": "Uberlândia, MG — Brasil 🇧🇷",
-        "comp_subtitle": "Valores de Referência",
-        "comp_hourly_label": "Taxa Horária",
-        "comp_hourly_note": "Projetos freelance & consultoria",
-        "comp_clt_label": "Salário Mensal (CLT)",
-        "comp_clt_note": "Baseado em experiência pleno/sênior",
-        "comp_intl_label": "Remoto Internacional",
-        "comp_intl_note": "USD para clientes internacionais",
-        "flexible_note": "Valores flexíveis conforme escopo, benefícios e modalidade.",
         "form_name": "Nome",
         "form_name_ph": "Seu nome completo",
         "form_email": "E-mail",
@@ -77,38 +71,58 @@
         "form_message_ph": "Conte sobre seu projeto ou oportunidade...",
         "form_send": "Enviar Mensagem",
         "form_success": "Mensagem enviada! Entrarei em contato em breve. 👋",
-        "form_error": "Não foi possível enviar. Tente o e-mail diretamente."
+        "form_error": "Não foi possível enviar. Tente novamente ou entre em contato pelo LinkedIn.",
+        "services_title": "Serviços",
+        "services": "Serviços de engenharia de interface, aplicações web e mobile e integrações com hardware e dados em tempo real. Escopo, prazo e investimento são definidos após uma conversa sobre o problema, os usuários e as restrições técnicas."
       },
       "general": {
         "download": "Baixar",
         "close": "Fechar"
+      },
+      "meta": {
+        "title": "Gustavo Barcelos Machado | Engenheiro de Software",
+        "description": "Construo interfaces para broadcast, streaming e sistemas de hardware em tempo real, com React, TypeScript, Next.js, Flutter e IA aplicada."
+      },
+      "footer": {
+        "updated": "Atualizado em dezembro de 2026."
       }
     },
     "en": {
       "nav": {
-        "home": "Home", "about": "About", "experience": "Exp.",
-        "work": "Projects", "documents": "Docs", "contact": "Contact"
+        "home": "Home",
+        "about": "About",
+        "experience": "Exp.",
+        "work": "Projects",
+        "documents": "Docs",
+        "contact": "Contact"
       },
       "hero": {
         "greeting": "Hello, I'm",
-        "title": "Mobile <span class=\"dim\">(Flutter) &amp;</span> Frontend Engineer",
-        "description": "5 years building high-complexity interfaces for <strong>IoT</strong>, <strong>Video Streaming</strong>, and hardware control. BSc in Computer Engineering, MSc student in Computer Science (UFU).",
-        "cta_primary": "Download CV",
-        "cta_secondary": "Let's talk",
-        "stat_years_label": "Years Exp.",
-        "stat_projects_label": "Projects",
-        "stat_langs_label": "Languages"
+        "title": "Software Engineer",
+        "description": "I build interfaces for broadcast, streaming and real-time hardware systems with React, TypeScript, Next.js, Flutter and applied AI.",
+        "cta_primary": "View projects",
+        "cta_secondary": "Resume",
+        "stat_years_label": "Years of experience",
+        "stat_rank_label": "FAPEMIG Centelha",
+        "stat_gpi_label": "Playcast GPI units produced",
+        "stat_pwa_label": "Registrations at PWA-powered congress",
+        "stat_rank_value": "6 of 749"
       },
       "about": {
         "subtitle": "My Journey",
         "title": "About Me",
         "box_exp": "Years Experience",
-        "box_projects": "Projects Delivered",
+        "box_projects": "In FAPEMIG Centelha",
         "box_degree": "MSc",
         "box_degree_sub": "UFU — Computer Science",
-        "box_langs": "Languages (PT/EN/ES)",
-        "description": "Currently at <strong>ViaSoftware / Viacast</strong>, I build proprietary hardware and software products for the <strong>Broadcast</strong> and <strong>Telecommunications</strong> markets.<br><br>My specialty is Flutter apps that communicate directly with embedded hardware — 4G/5G modems via AT Commands / serial ports, real-time telemetry dashboards — plus robust web interfaces with <strong>React / TypeScript</strong>, always focused on performance and <strong>Offline-First</strong> architectures.<br><br>Currently pursuing a Master's in Computer Science (UFU), researching Computer Vision applied to industrial automation.",
-        "cta": "Get in Touch"
+        "box_langs": "Native PT · EN B2 · Intermediate ES",
+        "description": "I build interfaces for products that have to work with hardware, live data and people in the field. I have 5+ years of experience, including my internship, across broadcast, streaming and aviation. I am an MSc student in Computer Science, focused on AI, at UFU in Uberlândia.",
+        "cta": "Get in Touch",
+        "stack_title": "Technical stack",
+        "stack": "React, TypeScript and Next.js (SSR, SSG and App Router) on the web; Flutter and Dart on mobile; Node.js, WebSockets, PostgreSQL and Firebase for services and real-time data. I also work with Python, Docker, Linux, Bash, legacy PHP modernisation and Figma.",
+        "open_source_title": "Open source",
+        "open_source": "I also publish reusable React components on npm.",
+        "source_code": "Source code"
       },
       "experience": {
         "subtitle": "Professional Path",
@@ -118,39 +132,22 @@
         "subtitle": "Portfolio",
         "title": "Featured Projects",
         "filter_all": "All",
-        "building_title": "Currently Building",
-        "building_subtitle": "Active projects under development",
-        "view_details": "View details",
-        "view_demo": "View demo"
+        "view_production": "View in production"
       },
       "documents": {
         "subtitle": "Downloads",
-        "title": "Documents & Certifications",
+        "title": "Resume and certifications",
         "cv_title": "Resume / CV",
-        "cv_desc": "Complete professional resume with experience, education and technical skills.",
-        "cover_title": "Cover Letter",
-        "cover_desc": "Personalized cover letter highlighting motivations and professional goals.",
-        "transcripts_title": "Academic Transcripts",
-        "transcripts_desc": "Complete transcript from Computer Engineering Bachelor (UFU).",
-        "diploma_title": "Diploma",
-        "diploma_desc": "Computer Engineering Diploma — Federal University of Uberlândia (UFU).",
+        "cv_desc": "Professional resume with experience, education and technical skills.",
         "view": "View",
         "credential": "View credential"
       },
       "contact": {
         "subtitle": "Contact",
         "title": "Let's Work Together",
-        "description": "Open to remote work, international projects and technical consulting.",
+        "description": "If you work in broadcast, aviation, energy, agriculture or products connecting software and hardware, I would be glad to exchange experiences.",
         "location_label": "Location",
         "location_value": "Uberlândia, MG — Brazil 🇧🇷",
-        "comp_subtitle": "Reference Rates",
-        "comp_hourly_label": "Hourly Rate",
-        "comp_hourly_note": "Freelance & consulting projects",
-        "comp_clt_label": "Monthly Salary (Full-time)",
-        "comp_clt_note": "Based on mid/senior experience",
-        "comp_intl_label": "International Remote",
-        "comp_intl_note": "USD for international clients",
-        "flexible_note": "Rates flexible depending on scope, benefits and contract type.",
         "form_name": "Name",
         "form_name_ph": "Your full name",
         "form_email": "Email",
@@ -161,38 +158,58 @@
         "form_message_ph": "Tell me about your project or opportunity...",
         "form_send": "Send Message",
         "form_success": "Message sent! I'll get back to you soon. 👋",
-        "form_error": "Could not send. Please try the email address directly."
+        "form_error": "Could not send. Please try again or contact me on LinkedIn.",
+        "services_title": "Services",
+        "services": "Interface engineering, web and mobile applications, and integrations involving hardware and real-time data. Scope, timeline and investment are defined after a conversation about the problem, its users and the technical constraints."
       },
       "general": {
         "download": "Download",
         "close": "Close"
+      },
+      "meta": {
+        "title": "Gustavo Barcelos Machado | Software Engineer",
+        "description": "I build interfaces for broadcast, streaming and real-time hardware systems with React, TypeScript, Next.js, Flutter and applied AI."
+      },
+      "footer": {
+        "updated": "Updated in December 2026."
       }
     },
     "es": {
       "nav": {
-        "home": "Inicio", "about": "Sobre", "experience": "Exp.",
-        "work": "Proyectos", "documents": "Docs", "contact": "Contacto"
+        "home": "Inicio",
+        "about": "Sobre",
+        "experience": "Exp.",
+        "work": "Proyectos",
+        "documents": "Docs",
+        "contact": "Contacto"
       },
       "hero": {
         "greeting": "Hola, soy",
-        "title": "Ingeniero <span class=\"dim\">Mobile (Flutter) &amp;</span> Frontend",
-        "description": "5 años creando interfaces de alta complejidad para <strong>IoT</strong>, <strong>Streaming de Video</strong> y control de hardware. Licenciado en Ingeniería Informática y estudiante de maestría (UFU).",
-        "cta_primary": "Descargar CV",
-        "cta_secondary": "Hablemos",
-        "stat_years_label": "Años Exp.",
-        "stat_projects_label": "Proyectos",
-        "stat_langs_label": "Idiomas"
+        "title": "Ingeniero de Software",
+        "description": "Construyo interfaces para broadcast, streaming y sistemas de hardware en tiempo real con React, TypeScript, Next.js, Flutter e IA aplicada.",
+        "cta_primary": "Ver proyectos",
+        "cta_secondary": "Currículum",
+        "stat_years_label": "Años de experiencia",
+        "stat_rank_label": "Centelha/FAPEMIG",
+        "stat_gpi_label": "Unidades Playcast GPI producidas",
+        "stat_pwa_label": "Inscritos en congreso con PWA",
+        "stat_rank_value": "6 de 749"
       },
       "about": {
         "subtitle": "Mi Trayectoria",
         "title": "Sobre Mí",
         "box_exp": "Años de Experiencia",
-        "box_projects": "Proyectos Entregados",
+        "box_projects": "En Centelha/FAPEMIG",
         "box_degree": "Máster",
         "box_degree_sub": "UFU — Ciencias de la Computación",
-        "box_langs": "Idiomas (PT/EN/ES)",
-        "description": "Actualmente en <strong>ViaSoftware / Viacast</strong>, desarrollo productos propietarios de hardware y software para los mercados de <strong>Broadcast</strong> y <strong>Telecomunicaciones</strong>.<br><br>Mi especialidad: apps Flutter que se comunican con hardware embebido — módems 4G/5G vía AT Commands, dashboards de telemetría en tiempo real — e interfaces web robustas con <strong>React / TypeScript</strong>, orientadas a rendimiento y arquitecturas <strong>Offline-First</strong>.",
-        "cta": "Contáctame"
+        "box_langs": "PT nativo · EN B2 · ES intermedio",
+        "description": "Construyo interfaces para productos que deben funcionar con hardware, datos en vivo y personas en campo. Tengo más de 5 años de experiencia, incluidas mis prácticas, en broadcast, streaming y aviación. Curso una maestría en Ciencias de la Computación, con enfoque en IA, en la UFU, en Uberlândia.",
+        "cta": "Contáctame",
+        "stack_title": "Stack técnica",
+        "stack": "React, TypeScript y Next.js (SSR, SSG y App Router) en web; Flutter y Dart en móvil; Node.js, WebSockets, PostgreSQL y Firebase en servicios y datos en tiempo real. También trabajo con Python, Docker, Linux, Bash, modernización de PHP legado y Figma.",
+        "open_source_title": "Código abierto",
+        "open_source": "También publico componentes React reutilizables en npm.",
+        "source_code": "Código fuente"
       },
       "experience": {
         "subtitle": "Trayectoria Profesional",
@@ -202,39 +219,22 @@
         "subtitle": "Portafolio",
         "title": "Proyectos Destacados",
         "filter_all": "Todos",
-        "building_title": "Construyendo Ahora",
-        "building_subtitle": "Proyectos activos en desarrollo",
-        "view_details": "Ver detalles",
-        "view_demo": "Ver demo"
+        "view_production": "Ver en producción"
       },
       "documents": {
         "subtitle": "Descargas",
-        "title": "Documentos & Certificaciones",
+        "title": "Currículum y certificaciones",
         "cv_title": "Currículum",
-        "cv_desc": "Currículum profesional completo con experiencia, formación y competencias técnicas.",
-        "cover_title": "Carta de Presentación",
-        "cover_desc": "Carta personalizada destacando motivaciones y objetivos profesionales.",
-        "transcripts_title": "Historial Académico",
-        "transcripts_desc": "Historial completo de Licenciatura en Ingeniería Informática (UFU).",
-        "diploma_title": "Diploma",
-        "diploma_desc": "Diploma de Ingeniería Informática — Universidad Federal de Uberlândia (UFU).",
+        "cv_desc": "Currículum profesional con experiencia, formación y competencias técnicas.",
         "view": "Ver",
         "credential": "Ver credencial"
       },
       "contact": {
         "subtitle": "Contacto",
         "title": "Trabajemos Juntos",
-        "description": "Abierto a trabajo remoto, proyectos internacionales y consultoría técnica.",
+        "description": "Si trabajas en broadcast, aviación, energía, agricultura o productos que conectan software y hardware, me gustaría intercambiar experiencias.",
         "location_label": "Ubicación",
         "location_value": "Uberlândia, MG — Brasil 🇧🇷",
-        "comp_subtitle": "Valores de Referencia",
-        "comp_hourly_label": "Tarifa por Hora",
-        "comp_hourly_note": "Proyectos freelance & consultoría",
-        "comp_clt_label": "Salario Mensual",
-        "comp_clt_note": "Basado en experiencia semi-senior/senior",
-        "comp_intl_label": "Remoto Internacional",
-        "comp_intl_note": "USD para clientes internacionales",
-        "flexible_note": "Valores negociables según alcance, beneficios y modalidad.",
         "form_name": "Nombre",
         "form_name_ph": "Tu nombre completo",
         "form_email": "Correo electrónico",
@@ -245,212 +245,316 @@
         "form_message_ph": "Cuéntame sobre tu proyecto u oportunidad...",
         "form_send": "Enviar Mensaje",
         "form_success": "¡Mensaje enviado! Me pondré en contacto pronto. 👋",
-        "form_error": "No se pudo enviar. Intenta el correo directamente."
+        "form_error": "No se pudo enviar. Inténtalo de nuevo o contáctame por LinkedIn.",
+        "services_title": "Servicios",
+        "services": "Servicios de ingeniería de interfaces, aplicaciones web y móviles e integraciones con hardware y datos en tiempo real. El alcance, el plazo y la inversión se definen tras conversar sobre el problema, los usuarios y las restricciones técnicas."
       },
       "general": {
         "download": "Descargar",
         "close": "Cerrar"
+      },
+      "meta": {
+        "title": "Gustavo Barcelos Machado | Ingeniero de Software",
+        "description": "Construyo interfaces para broadcast, streaming y sistemas de hardware en tiempo real con React, TypeScript, Next.js, Flutter e IA aplicada."
+      },
+      "footer": {
+        "updated": "Actualizado en diciembre de 2026."
       }
     }
   },
-
   "timeline": [
     {
       "period": {
-        "pt": "Jan 2021 – Presente · 4+ anos",
-        "en": "Jan 2021 – Present · 4+ years",
-        "es": "Ene 2021 – Presente · 4+ años"
+        "pt": "Abr 2024 – Presente",
+        "en": "Apr 2024 – Present",
+        "es": "Abr 2024 – Actualidad"
       },
       "role": {
-        "pt": "Engenheiro de Software Pleno",
-        "en": "Mid-level Software Engineer",
-        "es": "Ingeniero de Software Semi-Senior"
+        "pt": "Engenheiro de Software",
+        "en": "Software Engineer",
+        "es": "Ingeniero de Software"
       },
-      "company": "ViaSoftware / Viacast — Uberlândia, MG · Remoto Híbrido",
+      "company": "Viasoft",
       "description": {
-        "pt": "Desenvolvimento full-cycle de produtos de hardware e software para Broadcast e Telecom. Liderança técnica no <strong>Vlink Controller</strong> (Flutter + IoT), <strong>EPG Editor</strong> (React SaaS Offline-First) e modernização de múltiplos sistemas legados PHP para SPAs com React/Vite/Tailwind.",
-        "en": "Full-cycle development of hardware and software products for Broadcast and Telecom. Led <strong>Vlink Controller</strong> (Flutter + IoT), <strong>EPG Editor</strong> (React SaaS Offline-First) and modernized legacy PHP systems to SPAs using React / Vite / Tailwind.",
-        "es": "Desarrollo full-cycle de productos hardware/software para Broadcast y Telecom. Lideré <strong>Vlink Controller</strong> (Flutter + IoT), <strong>EPG Editor</strong> (React SaaS Offline-First) y modernización de sistemas PHP legacy a SPAs con React / Vite / Tailwind."
+        "pt": "A Viasoft é o desmembramento da área de software do grupo Viacast. Acompanhei a equipe na transição em abril de 2024, trabalhando em interfaces e software para broadcast e equipamentos.",
+        "en": "Viasoft is the software spin-off of the Viacast group. I moved with the team in April 2024, working on interfaces and software for broadcast and equipment.",
+        "es": "Viasoft es la escisión del área de software del grupo Viacast. Me incorporé con el equipo en abril de 2024, trabajando en interfaces y software para broadcast y equipos."
       },
-      "tags": ["Flutter", "React", "TypeScript", "IoT", "HLS", "Node.js", "Firebase", "Docker"]
+      "tags": [
+        "React",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "WebSockets"
+      ]
     },
     {
       "period": {
-        "pt": "2021 – Presente · Paralelo",
-        "en": "2021 – Present · Parallel",
-        "es": "2021 – Presente · Paralelo"
+        "pt": "Set 2022 – Mar 2024",
+        "en": "Sep 2022 – Mar 2024",
+        "es": "Sep 2022 – Mar 2024"
       },
       "role": {
-        "pt": "Freelancer & Pesquisador (Mestrado)",
-        "en": "Freelancer & Researcher (MSc)",
-        "es": "Freelancer & Investigador (Máster)"
+        "pt": "Desenvolvedor Front-end Júnior",
+        "en": "Junior Frontend Developer",
+        "es": "Desarrollador Frontend Junior"
       },
-      "company": "UFU — Uberlândia, MG",
+      "company": "Viacast",
       "description": {
-        "pt": "Projetos independentes: PWA Serverless para comunidade, sistema IPTV (ENTELVIAS), cortes automatizados de vídeo via IA (Streamlit/PyTorch) e SIMAS (monitoramento inteligente de subestações).",
-        "en": "Independent projects: community Serverless PWA, IPTV system (ENTELVIAS), automated AI-powered video cutting (Streamlit/PyTorch) and SIMAS (intelligent substation monitoring).",
-        "es": "Proyectos independientes: PWA Serverless para comunidad, sistema IPTV (ENTELVIAS), corte automatizado de videos con IA (Streamlit/PyTorch) y SIMAS (monitoreo inteligente de subestaciones)."
+        "pt": "Interfaces web e mobile para equipamentos de broadcast e modernização de sistemas legados.",
+        "en": "Web and mobile interfaces for broadcast equipment and modernisation of legacy systems.",
+        "es": "Interfaces web y móviles para equipos de broadcast y modernización de sistemas legados."
       },
-      "tags": ["Python", "PyTorch", "Streamlit", "Firebase", "OpenCV"]
+      "tags": [
+        "React",
+        "TypeScript",
+        "Flutter",
+        "PHP"
+      ]
     },
     {
       "period": {
-        "pt": "2018 – 2024 · Graduação + Mestrado",
-        "en": "2018 – 2024 · Undergrad + MSc",
-        "es": "2018 – 2024 · Grado + Máster"
+        "pt": "Jul 2021 – Ago 2022",
+        "en": "Jul 2021 – Aug 2022",
+        "es": "Jul 2021 – Ago 2022"
       },
       "role": {
-        "pt": "Engenharia da Computação (Bach.) + Mestrado em Ciências da Computação",
-        "en": "Computer Engineering (BSc) + MSc in Computer Science",
-        "es": "Ingeniería Informática (Grado) + Máster en CS"
+        "pt": "Estagiário de desenvolvimento",
+        "en": "Software Development Intern",
+        "es": "Practicante de desarrollo"
       },
-      "company": "Universidade Federal de Uberlândia — UFU",
-      "description": { "pt": "", "en": "", "es": "" },
-      "tags": ["Visão Computacional", "AWS Academy", "Mathematics for ML"]
+      "company": "Viacast",
+      "description": {
+        "pt": "Desenvolvi o EPG Editor para criação e edição de grades de programação de TV.",
+        "en": "Developed EPG Editor for creating and editing TV programme schedules.",
+        "es": "Desarrollé EPG Editor para crear y editar parrillas de programación de TV."
+      },
+      "tags": [
+        "React",
+        "TypeScript"
+      ]
+    },
+    {
+      "period": {
+        "pt": "Em andamento · defesa prevista Jul 2027",
+        "en": "In progress · expected defence Jul 2027",
+        "es": "En curso · defensa prevista Jul 2027"
+      },
+      "role": {
+        "pt": "Mestrado em Ciência da Computação",
+        "en": "MSc in Computer Science",
+        "es": "Maestría en Ciencias de la Computación"
+      },
+      "company": "Universidade Federal de Uberlândia (UFU)",
+      "description": {
+        "pt": "Aluno regular com foco em inteligência artificial.",
+        "en": "MSc student focused on artificial intelligence.",
+        "es": "Estudiante de maestría con enfoque en inteligencia artificial."
+      },
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "period": {
+        "pt": "Concluída em 2024",
+        "en": "Completed in 2024",
+        "es": "Finalizada en 2024"
+      },
+      "role": {
+        "pt": "Engenharia de Computação",
+        "en": "BSc in Computer Engineering",
+        "es": "Ingeniería de Computación"
+      },
+      "company": "Universidade Federal de Uberlândia (UFU)",
+      "description": {
+        "pt": "",
+        "en": "",
+        "es": ""
+      },
+      "tags": []
     }
   ],
-
   "projects": [
     {
-      "id": "vlink",
-      "category": ["mobile", "iot"],
-      "img": "./assets/img/projeto-1.png",
-      "link": "#",
-      "title": { "pt": "Vlink Controller", "en": "Vlink Controller", "es": "Vlink Controller" },
-      "tech": "Flutter · IoT · AT Commands · 4G/5G",
+      "id": "radio-ready",
+      "title": {
+        "pt": "Radio Ready",
+        "en": "Radio Ready",
+        "es": "Radio Ready"
+      },
+      "tech": "Flutter · On-device speech recognition",
       "description": {
-        "pt": "Liderança técnica em app crítico para configuração de modems 4G/5G. Eliminação de configuração manual via AT Commands e integração com hardware embarcado.",
-        "en": "Technical lead on a critical 4G/5G modem management app. Eliminated manual setup via AT Commands and embedded hardware integration.",
-        "es": "Liderazgo técnico en app crítica para configuración de módems 4G/5G vía comandos AT e integración con hardware embebido."
+        "pt": "Aplicativo Flutter para treinamento de comunicações aeronáuticas com reconhecimento de fala no dispositivo. Ficou em 6º lugar entre 749 projetos no estado no programa Centelha, da FAPEMIG, e está em teste fechado com mais de 20 testadores.",
+        "en": "Flutter app for aeronautical communication training with on-device speech recognition. It ranked 6th among 749 projects statewide in FAPEMIG’s Centelha programme and is in closed testing with more than 20 testers.",
+        "es": "Aplicación Flutter para entrenar comunicaciones aeronáuticas con reconocimiento de voz en el dispositivo. Obtuvo el 6.º puesto entre 749 proyectos estatales en el programa Centelha de FAPEMIG y está en pruebas cerradas con más de 20 participantes."
+      },
+      "category": [
+        "mobile"
+      ],
+      "img": "./assets/img/radio-ready-cover.png",
+      "alt": {
+        "pt": "Capa do Radio Ready com telas de treinamento de comunicações aeronáuticas",
+        "en": "Radio Ready cover with aeronautical communication training screens",
+        "es": "Portada de Radio Ready con pantallas de entrenamiento de comunicaciones aeronáuticas"
       }
     },
     {
       "id": "epg",
-      "category": ["web"],
+      "title": {
+        "pt": "EPG Editor",
+        "en": "EPG Editor",
+        "es": "EPG Editor"
+      },
+      "tech": "React · TypeScript",
+      "description": {
+        "pt": "Editor de grade de programação que desenvolvi durante meu estágio e hoje está em produção pública para emissoras e operações de TV criarem e editarem suas grades.",
+        "en": "Electronic programme guide editor I first built during my internship, now in public production for broadcasters and TV operations to create and edit programme schedules.",
+        "es": "Editor de programación que desarrollé durante mis prácticas y que hoy está en producción pública para que emisoras y operaciones de TV creen y editen sus parrillas."
+      },
+      "category": [
+        "web"
+      ],
       "img": "./assets/img/projeto-2.png",
-      "link": "https://viacast.tv/epg/",
-      "title": { "pt": "EPG Editor (SaaS)", "en": "EPG Editor (SaaS)", "es": "EPG Editor (SaaS)" },
-      "tech": "React · TypeScript · Serverless · Offline-First",
-      "description": {
-        "pt": "Interface SaaS para emissoras de TV no padrão Globo. Arquitetura Serverless com operação 100% offline e alta performance.",
-        "en": "SaaS interface for TV broadcasters (Globo Standard). Serverless architecture with 100% offline operation and high performance.",
-        "es": "Interfaz SaaS para emisoras de TV (estándar Globo). Arquitectura Serverless con operación 100% offline y alta performance."
-      }
-    },
-    {
-      "id": "broadcast-spa",
-      "category": ["web"],
-      "img": "./assets/img/projeto-3.gif",
-      "link": "#",
-      "title": {
-        "pt": "Modernização de Sistemas Broadcast",
-        "en": "Broadcast Systems Modernization",
-        "es": "Modernización de Sistemas Broadcast"
+      "alt": {
+        "pt": "Interface de edição de grade de TV",
+        "en": "TV schedule editing interface",
+        "es": "Interfaz de edición de programación de TV"
       },
-      "tech": "React · Vite · Tailwind CSS · TypeScript",
-      "description": {
-        "pt": "Refatoração completa de interfaces legadas (PHP) para SPAs modernas, otimizando controle de encoders e decoders de vídeo.",
-        "en": "Full refactor of legacy PHP interfaces into modern SPAs, optimizing video encoder and decoder control systems.",
-        "es": "Refactorización completa de interfaces PHP legacy a SPAs modernas, optimizando el control de encoders y decoders de video."
-      }
-    },
-    {
-      "id": "radio-tactical",
-      "category": ["mobile", "iot"],
-      "img": "./assets/img/projeto-4.png",
-      "link": "#",
-      "title": {
-        "pt": "Comunicação Tática via Rádio",
-        "en": "Tactical Radio Communication",
-        "es": "Comunicación Táctica por Radio"
-      },
-      "tech": "Flutter · NanoPi · WebSocket · Telemetria",
-      "description": {
-        "pt": "App para controle de codificação em áreas remotas. Dashboard de telemetria em tempo real e integração com APIs de roteadores.",
-        "en": "App for encoding control in remote areas. Real-time telemetry dashboard and router API integration.",
-        "es": "App para control de codificación en áreas remotas. Dashboard de telemetría en tiempo real e integración con APIs de routers."
-      }
+      "link": "https://viacast.tv/epg"
     },
     {
       "id": "gpi",
-      "category": ["iot"],
-      "img": "./assets/img/projeto-5.png",
-      "link": "#",
-      "title": { "pt": "Playcast GPI", "en": "Playcast GPI", "es": "Playcast GPI" },
-      "tech": "Node.js · Hardware · Automation · Broadcast",
+      "title": {
+        "pt": "Playcast GPI",
+        "en": "Playcast GPI",
+        "es": "Playcast GPI"
+      },
+      "tech": "Node.js · Hardware · Broadcast",
       "description": {
-        "pt": "Automação de playout integrada ao hardware para sincronização de transmissões críticas em estúdios de televisão.",
-        "en": "Playout automation integrated with hardware for critical broadcast synchronization in TV studios.",
-        "es": "Automatización de playout integrada con hardware para sincronización crítica de transmisiones en estudios de TV."
+        "pt": "Interfaces e software para equipamento de broadcast, incluindo operação, status e integração com o fluxo da emissora. Quase 100 unidades do equipamento foram produzidas.",
+        "en": "Interfaces and software for broadcast equipment, covering operation, status and integration with station workflows. Almost 100 units of the equipment were produced.",
+        "es": "Interfaces y software para equipos de broadcast, incluida la operación, el estado y la integración con el flujo de la emisora. Se produjeron casi 100 unidades del equipo."
+      },
+      "category": [
+        "iot"
+      ],
+      "img": "./assets/img/projeto-5.png",
+      "alt": {
+        "pt": "Equipamento Playcast GPI e suas conexões",
+        "en": "Playcast GPI equipment and connections",
+        "es": "Equipo Playcast GPI y sus conexiones"
       }
     },
     {
       "id": "pwa",
-      "category": ["web"],
-      "img": "./assets/img/projeto-6.png",
-      "link": "#",
       "title": {
-        "pt": "PWA Comunitário (Serverless)",
-        "en": "Community PWA (Serverless)",
-        "es": "PWA Comunitario (Serverless)"
+        "pt": "IBCU Online",
+        "en": "IBCU Online",
+        "es": "IBCU Online"
       },
-      "tech": "React · TypeScript · Firebase · Offline-First",
+      "tech": "React · TypeScript · Firebase",
       "description": {
-        "pt": "Progressive Web App com arquitetura Serverless (Firestore/Auth) para alta escalabilidade e baixo custo operacional.",
-        "en": "Progressive Web App with Serverless architecture (Firestore/Auth) for high scalability and low operating costs.",
-        "es": "Progressive Web App con arquitectura Serverless (Firestore/Auth) para alta escalabilidad y bajo costo operativo."
+        "pt": "Projeto extensionista desenvolvido integralmente por mim de dezembro de 2023 a abril de 2024, com inscrição, pagamento via Pix por código gerado pela plataforma e ticket de confirmação. Foi usado em um congresso com 238 inscritos e em um evento com 70 participantes e R$ 3.035 arrecadados.",
+        "en": "University extension project built end to end by me from December 2023 to April 2024, with registration, Pix payment through a platform-generated code and a confirmation ticket. It supported a congress with 238 registrations and an event with 70 participants that raised BRL 3,035.",
+        "es": "Proyecto de extensión universitaria desarrollado íntegramente por mí de diciembre de 2023 a abril de 2024, con inscripción, pago Pix mediante código generado por la plataforma y ticket de confirmación. Se utilizó en un congreso con 238 inscritos y un evento con 70 participantes que recaudó BRL 3.035."
+      },
+      "category": [
+        "web"
+      ],
+      "img": "./assets/img/projeto-6.png",
+      "alt": {
+        "pt": "Capa do IBCU Online com telas do aplicativo comunitário",
+        "en": "IBCU Online cover featuring community app screens",
+        "es": "Portada de IBCU Online con pantallas de la aplicación comunitaria"
+      }
+    },
+    {
+      "id": "vlink",
+      "title": {
+        "pt": "Vlink Mobile",
+        "en": "Vlink Mobile",
+        "es": "Vlink Mobile"
+      },
+      "tech": "Flutter · Wi-Fi · Hardware",
+      "description": {
+        "pt": "Desenvolvi interfaces mobile para configurar e controlar equipamentos via Wi-Fi.",
+        "en": "Developed mobile interfaces for configuring and controlling equipment via Wi-Fi.",
+        "es": "Desarrollé interfaces móviles para configurar y controlar equipos por Wi-Fi."
+      },
+      "category": [
+        "mobile",
+        "iot"
+      ],
+      "img": "./assets/img/projeto-1.png",
+      "alt": {
+        "pt": "Capturas do aplicativo Vlink para controle de equipamentos",
+        "en": "Vlink app screens for equipment control",
+        "es": "Pantallas de Vlink para control de equipos"
+      }
+    },
+    {
+      "id": "broadcast-spa",
+      "title": {
+        "pt": "Modernização de encoders",
+        "en": "Encoder modernisation",
+        "es": "Modernización de encoders"
+      },
+      "tech": "React · TypeScript · Vite · PHP",
+      "description": {
+        "pt": "Modernizei interfaces PHP legadas para SPAs utilizadas no controle de encoders e decoders de vídeo.",
+        "en": "Modernised legacy PHP interfaces into SPAs used to control video encoders and decoders.",
+        "es": "Modernicé interfaces PHP heredadas a SPA para controlar encoders y decoders de vídeo."
+      },
+      "category": [
+        "web"
+      ],
+      "img": "./assets/img/projeto-3.gif",
+      "alt": {
+        "pt": "Interfaces de monitoramento de vídeo",
+        "en": "Video monitoring interfaces",
+        "es": "Interfaces de monitorización de vídeo"
+      }
+    },
+    {
+      "id": "radio-tactical",
+      "title": {
+        "pt": "Mach Stream",
+        "en": "Mach Stream",
+        "es": "Mach Stream"
+      },
+      "tech": "Flutter · WebSockets · Hardware",
+      "description": {
+        "pt": "Desenvolvi interfaces para controle de equipamentos e acompanhamento de telemetria em tempo real em operações remotas.",
+        "en": "Developed interfaces for equipment control and real-time telemetry in remote operations.",
+        "es": "Desarrollé interfaces para controlar equipos y visualizar telemetría en tiempo real en operaciones remotas."
+      },
+      "category": [
+        "mobile",
+        "iot"
+      ],
+      "img": "./assets/img/projeto-4.png",
+      "alt": {
+        "pt": "Capa do Mach Stream com telas de controle de encoders de áudio e telemetria",
+        "en": "Mach Stream cover showing audio encoder control and telemetry screens",
+        "es": "Portada de Mach Stream con pantallas de control de codificadores de audio y telemetría"
       }
     }
   ],
-
-  "buildingNow": [
-    {
-      "title": { "pt": "IPTV (ENTELVIAS)", "en": "IPTV (ENTELVIAS)", "es": "IPTV (ENTELVIAS)" },
-      "subtitle": { "pt": "Streaming & TV", "en": "Streaming & TV", "es": "Streaming & TV" }
-    },
-    {
-      "title": {
-        "pt": "Cortes de vídeo via IA (Streamlit)",
-        "en": "AI-powered video cutting (Streamlit)",
-        "es": "Cortes de video con IA (Streamlit)"
-      },
-      "subtitle": { "pt": "IA & Automação", "en": "AI & Automation", "es": "IA & Automatización" }
-    },
-    {
-      "title": {
-        "pt": "SIMAS – Monitoramento de Subestações",
-        "en": "SIMAS – Substation Monitoring",
-        "es": "SIMAS – Monitoreo de Subestaciones"
-      },
-      "subtitle": { "pt": "IoT & Python", "en": "IoT & Python", "es": "IoT & Python" }
-    }
-  ],
-
   "documents": {
     "cv": {
       "files": [
-        { "lang_label": "PT", "href": "./assets/pdf/gustavo-b-machado.pdf" },
-        { "lang_label": "EN", "href": "./assets/pdf/gustavo-b-machado-en.pdf" },
-        { "lang_label": "ES", "href": "./assets/pdf/gustavo-b-machado-es.pdf" }
+        {
+          "lang_label": "Currículo (PT)",
+          "href": "./assets/pdf/Gustavo-Barcelos-Machado-CV-PT.pdf"
+        },
+        {
+          "lang_label": "Resume (EN)",
+          "href": "./assets/pdf/Gustavo-Barcelos-Machado-CV-EN.pdf"
+        }
       ]
-    },
-    "cover": {
-      "view_href": "./assets/pdf/cover-letter.pdf",
-      "files": [
-        { "lang_label": "PT", "href": "./assets/pdf/cover-letter.pdf" },
-        { "lang_label": "EN", "href": "./assets/pdf/cover-letter-en.pdf" },
-        { "lang_label": "ES", "href": "./assets/pdf/cover-letter-es.pdf" }
-      ]
-    },
-    "transcripts": {
-      "files": [{ "lang_label": "PDF", "href": "./assets/pdf/transcripts.pdf" }]
-    },
-    "diploma": {
-      "view_href": "./assets/pdf/diploma.pdf",
-      "files": [{ "lang_label": "PDF", "href": "./assets/pdf/diploma.pdf" }]
     }
   },
-
   "certifications": [
     {
       "title": "AWS Academy Cloud Foundations",
@@ -463,18 +567,8 @@
       "credential_url": "https://www.coursera.org/account/accomplishments/verify/9Q8JYPEDZQQ6"
     }
   ],
-
   "contact": {
-    "email": "gustavobmachado105@gmail.com",
-    "whatsapp": "https://wa.me/5534991958314",
-    "whatsapp_display": "+55 (34) 99195-8314",
     "linkedin": "https://www.linkedin.com/in/gustavo-machado-40a250186",
     "github": "https://github.com/gusbmachado"
-  },
-
-  "compensation": {
-    "hourly_brl": "R$ 40/h",
-    "monthly_clt": "R$ 5k–7k",
-    "international_usd": "US$ 15/h"
   }
 }

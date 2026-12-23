@@ -1,7 +1,7 @@
 # gusbmachado.github.io
 
 Personal portfolio — **Gustavo Barcelos Machado**  
-Mobile & Frontend Engineer · Flutter · React · TypeScript
+Software Engineer · Broadcast · Streaming · Real-time hardware · Applied AI
 
 Live → **[gusbmachado.github.io](https://gusbmachado.github.io)**
 
@@ -39,7 +39,6 @@ Live → **[gusbmachado.github.io](https://gusbmachado.github.io)**
     │       ├── nav.js           # Active link (IntersectionObserver) + scroll-up
     │       ├── animations.js    # Hero canvas, fade-in, counters, progress bars, filters
     │       ├── render.js        # Renders timeline, projects, documents from JSON
-    │       ├── modal.js         # PDF viewer modal
     │       └── contact.js       # Contact form → Formspree
     └── pdf/
 ```
@@ -65,6 +64,6 @@ The form posts to [Formspree](https://formspree.io) (free tier: 50 submissions/m
 | 1 | `#home` | Hero — canvas particle network, stats, CTAs |
 | 2 | `#about` | Summary, info boxes |
 | 3 | `#experience` | Timeline (rendered from JSON) |
-| 4 | `#work` | Filterable project grid + "currently building" strip |
-| 5 | `#documents` | CV, certificates — PDF modal viewer |
-| 6 | `#contact` | Contact form + compensation panel |
+| 4 | `#work` | Filterable project grid |
+| 5 | `#documents` | CV downloads and certificates |
+| 6 | `#contact` | Contact form and services |

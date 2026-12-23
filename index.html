@@ -5,14 +5,20 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0F1419">
-  <title>Gustavo Barcelos Machado | Mobile &amp; Frontend Engineer</title>
-  <meta name="description" content="Engenheiro de Software com 5 anos de experiência em Flutter, React e TypeScript. Especialista em IoT, Streaming de Vídeo e Arquiteturas Offline-First.">
-  <meta name="keywords" content="Flutter Developer, React Developer, TypeScript, Mobile, Frontend, IoT, Uberlândia, Software Engineer">
+  <title>Gustavo Barcelos Machado | Engenheiro de Software</title>
+  <meta name="description" content="Interfaces para broadcast, streaming e hardware em tempo real com React, TypeScript, Next.js, Flutter e IA aplicada.">
+  <meta name="keywords" content="Software Engineer, React, TypeScript, Next.js, Flutter, Broadcast, Streaming, Applied AI, Uberlândia">
   <meta name="author" content="Gustavo Barcelos Machado">
-  <meta property="og:title" content="Gustavo Barcelos Machado | Mobile &amp; Frontend Engineer">
-  <meta property="og:description" content="Engenheiro de Software com 5 anos em Flutter, React e IoT">
+  <meta property="og:title" content="Gustavo Barcelos Machado | Engenheiro de Software">
+  <meta property="og:description" content="Interfaces para broadcast, streaming e hardware em tempo real com React, TypeScript, Next.js, Flutter e IA aplicada.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="./assets/img/icon.png">
+  <meta property="og:image" content="https://gusbmachado.github.io/assets/img/social-card.png">
+  <meta property="og:url" content="https://gusbmachado.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://gusbmachado.github.io/assets/img/social-card.png">
+  <meta name="twitter:title" content="Gustavo Barcelos Machado | Engenheiro de Software">
+  <meta name="twitter:description" content="Interfaces para broadcast, streaming e hardware em tempo real com React, TypeScript, Next.js, Flutter e IA aplicada.">
+  <link rel="canonical" href="https://gusbmachado.github.io/">
   <link rel="icon" href="./assets/img/icon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,9 +48,9 @@
 
     <div class="nav__controls">
       <div class="lang-selector" role="group" aria-label="Language selector">
-        <span class="lang-option" data-lang="pt-BR" role="button" tabindex="0">PT</span>
-        <span class="lang-option" data-lang="en"    role="button" tabindex="0">EN</span>
-        <span class="lang-option" data-lang="es"    role="button" tabindex="0">ES</span>
+        <button type="button" class="lang-option" data-lang="pt-BR" aria-pressed="false">PT</button>
+        <button type="button" class="lang-option" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="lang-option" data-lang="es" aria-pressed="false">ES</button>
       </div>
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" aria-pressed="false">
         <i class="bx bx-moon"></i>
@@ -70,25 +76,29 @@
 
       <div class="home__stats">
         <div class="stat-item">
-          <span class="stat-number" data-count="5" data-suffix="+">5+</span>
+          <span class="stat-number">5+</span>
           <span class="stat-label" data-i18n="hero.stat_years_label"></span>
         </div>
         <div class="stat-item">
-          <span class="stat-number" data-count="18" data-suffix="+">18+</span>
-          <span class="stat-label" data-i18n="hero.stat_projects_label"></span>
+          <span class="stat-number" data-i18n="hero.stat_rank_value">6 de 749</span>
+          <span class="stat-label" data-i18n="hero.stat_rank_label"></span>
         </div>
         <div class="stat-item">
-          <span class="stat-number" data-count="3">3</span>
-          <span class="stat-label" data-i18n="hero.stat_langs_label"></span>
+          <span class="stat-number">~100</span>
+          <span class="stat-label" data-i18n="hero.stat_gpi_label"></span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">238</span>
+          <span class="stat-label" data-i18n="hero.stat_pwa_label"></span>
         </div>
       </div>
 
       <div class="home__buttons">
-        <a href="./assets/pdf/gustavo-b-machado.pdf" download class="button button--primary">
-          <i class="bx bxs-download"></i>
+        <a href="#work" class="button button--primary">
+          <i class="bx bx-briefcase"></i>
           <span data-i18n="hero.cta_primary"></span>
         </a>
-        <a href="#contact" class="button button--ghost">
+        <a href="#documents" class="button button--ghost">
           <span data-i18n="hero.cta_secondary"></span>
         </a>
       </div>
@@ -96,8 +106,6 @@
       <div class="home__social">
         <a href="https://www.linkedin.com/in/gustavo-machado-40a250186" target="_blank" rel="noopener" class="home__social-link" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
         <a href="https://github.com/gusbmachado"                         target="_blank" rel="noopener" class="home__social-link" aria-label="GitHub"><i class="bx bxl-github"></i></a>
-        <a href="mailto:gustavobmachado105@gmail.com"                    class="home__social-link" aria-label="E-mail"><i class="bx bx-envelope"></i></a>
-        <a href="https://wa.me/5534991958314"                            target="_blank" rel="noopener" class="home__social-link" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
       </div>
     </div>
   </div>
@@ -115,12 +123,12 @@
       <div class="about__info">
         <div class="about__box fade-in">
           <i class="bx bx-briefcase about__icon"></i>
-          <h3 class="about__title">~5</h3>
+          <h3 class="about__title">5+</h3>
           <span class="about__subtitle" data-i18n="about.box_exp"></span>
         </div>
         <div class="about__box fade-in">
           <i class="bx bx-code-block about__icon"></i>
-          <h3 class="about__title">18+</h3>
+          <h3 class="about__title" data-i18n="hero.stat_rank_value">6 de 749</h3>
           <span class="about__subtitle" data-i18n="about.box_projects"></span>
         </div>
         <div class="about__box fade-in">
@@ -137,6 +145,15 @@
 
       <div class="about__data fade-in">
         <p class="about__description" data-i18n-html="about.description"></p>
+        <h3 data-i18n="about.stack_title"></h3>
+        <p class="about__description" data-i18n="about.stack"></p>
+        <h3 data-i18n="about.open_source_title"></h3>
+        <p data-i18n="about.open_source"></p>
+        <ul class="open-source__links">
+          <li><a href="https://www.npmjs.com/package/react-custom-duration-picker" target="_blank" rel="noopener">react-custom-duration-picker</a>
+            · <a href="https://github.com/gusbmachado/Duration-Picker-Component" target="_blank" rel="noopener" data-i18n="about.source_code"></a></li>
+          <li><a href="https://www.npmjs.com/package/react-dynamic-tabs" target="_blank" rel="noopener">react-dynamic-tabs</a></li>
+        </ul>
         <a href="#contact" class="button button--primary">
           <span data-i18n="about.cta"></span>
           <i class="bx bx-right-arrow-alt"></i>
@@ -167,27 +184,17 @@
     </div>
 
     <div class="work__filters" role="group" aria-label="Filter projects">
-      <span class="work__item active-work" data-filter="all">
+      <button type="button" class="work__item active-work" data-filter="all">
         <span data-i18n="work.filter_all"></span>
-      </span>
-      <span class="work__item" data-filter="mobile">Mobile</span>
-      <span class="work__item" data-filter="web">Web</span>
-      <span class="work__item" data-filter="iot">IoT</span>
+      </button>
+      <button type="button" class="work__item" data-filter="mobile">Mobile</button>
+      <button type="button" class="work__item" data-filter="web">Web</button>
+      <button type="button" class="work__item" data-filter="iot">IoT</button>
     </div>
 
     <!-- Rendered by render.js -->
     <div class="work__container"></div>
 
-    <!-- Currently Building strip -->
-    <div class="building__strip">
-      <div class="building__strip-header">
-        <span class="building__pulse-dot"></span>
-        <h3 class="building__strip-title" data-i18n="work.building_title"></h3>
-        <span class="building__strip-sub"  data-i18n="work.building_subtitle"></span>
-      </div>
-      <!-- Rendered by render.js -->
-      <div class="building__grid" id="building-list"></div>
-    </div>
   </div>
 </section>
 
@@ -215,7 +222,7 @@
     <div class="contact__layout">
 
       <!-- Contact form -->
-      <form class="contact__form fade-in" id="contactForm" novalidate>
+      <form class="contact__form fade-in" id="contactForm">
         <div class="contact__form-row">
           <div class="contact__form-group">
             <label class="contact__form-label" for="contactName" data-i18n="contact.form_name"></label>
@@ -248,34 +255,14 @@
         <p class="contact__form-feedback" id="contactFeedback" aria-live="polite"></p>
         <!-- Quick direct links -->
         <div class="contact__quick-links">
-          <a href="mailto:gustavobmachado105@gmail.com" class="contact__quick-link" aria-label="Email"><i class="bx bx-envelope"></i></a>
-          <a href="https://wa.me/5534991958314" target="_blank" rel="noopener" class="contact__quick-link" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
           <a href="https://www.linkedin.com/in/gustavo-machado-40a250186" target="_blank" rel="noopener" class="contact__quick-link" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
           <a href="https://github.com/gusbmachado" target="_blank" rel="noopener" class="contact__quick-link" aria-label="GitHub"><i class="bx bxl-github"></i></a>
         </div>
       </form>
 
-      <!-- Compensation panel -->
       <div class="compensation__panel fade-in">
-        <h3 class="compensation__panel-title" data-i18n="contact.comp_subtitle"></h3>
-        <div class="compensation__items">
-          <div class="compensation__item">
-            <span class="compensation__item-label" data-i18n="contact.comp_hourly_label"></span>
-            <span class="compensation__item-value">R$ 40/h</span>
-            <span class="compensation__item-note"  data-i18n="contact.comp_hourly_note"></span>
-          </div>
-          <div class="compensation__item">
-            <span class="compensation__item-label" data-i18n="contact.comp_clt_label"></span>
-            <span class="compensation__item-value">R$ 5k–7k</span>
-            <span class="compensation__item-note"  data-i18n="contact.comp_clt_note"></span>
-          </div>
-          <div class="compensation__item">
-            <span class="compensation__item-label" data-i18n="contact.comp_intl_label"></span>
-            <span class="compensation__item-value">US$ 15/h</span>
-            <span class="compensation__item-note"  data-i18n="contact.comp_intl_note"></span>
-          </div>
-        </div>
-        <p class="compensation__flex-note" data-i18n="contact.flexible_note"></p>
+        <h3 class="compensation__panel-title" data-i18n="contact.services_title"></h3>
+        <p data-i18n="contact.services"></p>
       </div>
 
     </div>
@@ -288,7 +275,7 @@
 <footer class="footer">
   <div class="container">
     <p class="footer__copy">
-      &copy; 2025 Gustavo Barcelos Machado
+      &copy; <span id="copyright-year">2026</span> Gustavo Barcelos Machado. <span data-i18n="footer.updated"></span>
     </p>
   </div>
 </footer>
@@ -302,28 +289,6 @@
   <a href="#documents"  class="mnav__link" aria-label="Documents"><i class="bx bx-file"></i></a>
   <a href="#contact"    class="mnav__link" aria-label="Contact"><i class="bx bx-message-square-detail"></i></a>
 </nav>
-
-<!-- ═══════════════════ PDF MODAL ═══════════════════ -->
-<div class="pdf-modal" id="pdfModal" aria-hidden="true" role="dialog"
-     aria-modal="true" aria-labelledby="pdfModalTitle">
-  <div class="pdf-modal__panel" role="document">
-    <div class="pdf-modal__header">
-      <span class="pdf-modal__title" id="pdfModalTitle">PDF</span>
-      <div class="pdf-modal__actions">
-        <a class="pdf-modal__btn" id="pdfDownload" href="#" download>
-          <i class="bx bxs-download"></i>
-          <span data-i18n="general.download"></span>
-        </a>
-        <button class="pdf-modal__btn pdf-modal__btn--close" id="pdfClose"
-                type="button" aria-label="Close">
-          <i class="bx bx-x"></i>
-          <span data-i18n="general.close"></span>
-        </button>
-      </div>
-    </div>
-    <iframe class="pdf-modal__frame" id="pdfFrame" title="PDF Viewer" loading="lazy"></iframe>
-  </div>
-</div>
 
 <!-- ═══════════════════ SCROLL UP ═══════════════════ -->
 <button class="scrollup" id="scroll-up" aria-label="Scroll to top">

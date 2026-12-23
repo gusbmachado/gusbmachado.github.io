@@ -3,7 +3,6 @@
  */
 
 import { getLang, onLangChange } from './i18n.js';
-import { initFadeIn } from './animations.js';
 
 /* Helper: get localised field (supports string shorthand) */
 function t(field, lang) {
@@ -65,42 +64,19 @@ function renderProjects(data, lang) {
   const i18n = data.i18n[lang === 'en' ? 'en' : lang === 'es' ? 'es' : 'pt'];
 
   container.innerHTML = data.projects.map(p => `
-    <article class="work__card ${p.category.join(' ')} fade-in">
-      <img src="${p.img}" alt="${t(p.title, lang)}" class="work__img" loading="lazy">
+    <article class="work__card ${p.category.join(' ')}">
+      ${p.img ? `<img src="${p.img}" alt="${t(p.alt, lang)}" class="work__img" width="1024" height="500" decoding="async">` : ''}
       <div class="work__content">
         <h3 class="work__title">${t(p.title, lang)}</h3>
         <p class="work__tech">${p.tech}</p>
         <p class="work__description">${t(p.description, lang)}</p>
-        <a href="${p.link}" ${p.link !== '#' ? 'target="_blank" rel="noopener"' : ''}
-           class="work__button">
-          ${p.link !== '#' ? i18n.work.view_demo : i18n.work.view_details}
-          <i class="bx bx-right-arrow-alt"></i>
-        </a>
+        ${p.link ? `<a href="${p.link}" target="_blank" rel="noopener" class="work__button">
+          ${i18n.work.view_production} <i class="bx bx-right-arrow-alt"></i>
+        </a>` : ''}
       </div>
     </article>
   `).join('');
 
-  reObserveFadeIn(container);
-}
-
-/* ══════════════════════════════════════════
-   CURRENTLY BUILDING
-══════════════════════════════════════════ */
-function renderBuildingNow(data, lang) {
-  const container = document.getElementById('building-list');
-  if (!container || !data?.buildingNow?.length) return;
-
-  container.innerHTML = data.buildingNow.map((item, i) => `
-    <div class="building__card fade-in" style="transition-delay:${i * 80}ms">
-      <div class="building__pulse"></div>
-      <div>
-        <p class="building__card-title">${t(item.title, lang)}</p>
-        <span class="building__card-subtitle">${t(item.subtitle, lang)}</span>
-      </div>
-    </div>
-  `).join('');
-
-  reObserveFadeIn(container);
 }
 
 /* ══════════════════════════════════════════
@@ -113,66 +89,18 @@ function renderDocuments(data, lang) {
   const certs = data.certifications || [];
   const lk    = lang === 'en' ? 'en' : lang === 'es' ? 'es' : 'pt';
   const i18n  = data.i18n[lk].documents;
-  const gen   = data.i18n[lk].general;
-
-  function badge(file, isDownload = true) {
-    if (isDownload) {
-      return `<a href="${file.href}" download class="doc-lang-badge">
-        <i class="bx bxs-download"></i> ${file.lang_label}</a>`;
-    }
-    return `<a href="${file.href}" class="doc-lang-badge js-open-pdf"
-        data-pdf="${file.href}" data-title="${i18n.view}">
-      <i class="bx bx-show"></i> ${gen.download === 'Baixar' ? 'Ver' : (gen.download === 'Download' ? 'View' : 'Ver')}</a>`;
-  }
-
-  const docCards = [
-    {
-      icon: 'bxs-file-doc',
-      titleKey: 'cv_title',
-      descKey: 'cv_desc',
-      files: d.cv.files,
-      hasView: false
-    },
-    {
-      icon: 'bxs-envelope',
-      titleKey: 'cover_title',
-      descKey: 'cover_desc',
-      files: d.cover.files,
-      viewHref: d.cover.view_href,
-      hasView: true
-    },
-    {
-      icon: 'bxs-graduation',
-      titleKey: 'transcripts_title',
-      descKey: 'transcripts_desc',
-      files: d.transcripts.files,
-      hasView: false
-    },
-    {
-      icon: 'bxs-award',
-      titleKey: 'diploma_title',
-      descKey: 'diploma_desc',
-      files: d.diploma.files,
-      viewHref: d.diploma.view_href,
-      hasView: true
-    }
-  ].map(card => `
+  const docCards = d.cv.files.length ? `
     <div class="doc-card fade-in">
       <div class="doc-card__header">
-        <div class="doc-card__icon"><i class="bx ${card.icon}"></i></div>
-        <h3 class="doc-card__title">${i18n[card.titleKey]}</h3>
+        <div class="doc-card__icon"><i class="bx bxs-file-doc"></i></div>
+        <h3 class="doc-card__title">${i18n.cv_title}</h3>
       </div>
-      <p class="doc-card__description">${i18n[card.descKey]}</p>
+      <p class="doc-card__description">${i18n.cv_desc}</p>
       <div class="doc-card__languages">
-        ${card.hasView && card.viewHref ? `
-          <a href="${card.viewHref}" class="doc-lang-badge js-open-pdf"
-             data-pdf="${card.viewHref}" data-title="${i18n[card.titleKey]}">
-            <i class="bx bx-show"></i> ${i18n.view}
-          </a>` : ''}
-        ${card.files.map(f => badge(f)).join('')}
+        ${d.cv.files.map(file => `<a href="${file.href}" download class="doc-lang-badge">
+          <i class="bx bxs-download"></i> ${file.lang_label}</a>`).join('')}
       </div>
-    </div>
-  `).join('');
+    </div>` : '';
 
   const certCards = certs.map(cert => `
     <div class="doc-card fade-in">
@@ -204,14 +132,13 @@ export function initRender(data) {
 
   renderTimeline(data, lang);
   renderProjects(data, lang);
-  renderBuildingNow(data, lang);
   renderDocuments(data, lang);
 
   // Re-render translatable dynamic sections on language change
   onLangChange(newLang => {
     renderTimeline(data, newLang);
     renderProjects(data, newLang);
-    renderBuildingNow(data, newLang);
+    document.querySelector(".work__item.active-work")?.click();
     renderDocuments(data, newLang);
   });
 }

@@ -7,7 +7,6 @@ import { initI18n }      from './modules/i18n.js';
 import { initTheme }     from './modules/theme.js';
 import { initNav }       from './modules/nav.js';
 import { initRender }    from './modules/render.js';
-import { initModal }     from './modules/modal.js';
 import { initContact }   from './modules/contact.js';
 import {
   initHeroCanvas,
@@ -30,7 +29,7 @@ async function boot() {
 
   // 4. UI / interaction modules
   initNav();
-  initModal();
+  document.getElementById("copyright-year").textContent = new Date().getFullYear();
   initContact();
 
   // 5. Animations (after render so elements exist in DOM)
